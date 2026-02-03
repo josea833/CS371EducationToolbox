@@ -1,0 +1,66 @@
+User statistics, generated on 2024-11-18 09:38:13.638139
+------
+User: JayRaeBeaR       commits:9        pullrequests:0        othermerges:0       
+   filetype:.java      added:1617       removed:80
+   filetype:.css       added:239        removed:2
+   binfile:.class      number:1
+------
+User: edward           commits:1        pullrequests:0        othermerges:0       
+   filetype:.xml       added:29         removed:18
+   filetype:.md        added:0          removed:2
+   filetype:.java      added:613        removed:262
+   filetype:.txt       added:0          removed:0
+   binfile:.class      number:12
+   binfile:.png        number:8
+------
+User: josea833         commits:33       pullrequests:7        othermerges:4       
+   filetype:no-ext     added:13         removed:0
+   filetype:.drawio    added:495        removed:0
+   filetype:.css       added:458        removed:0
+   filetype:.MF        added:5          removed:5
+   filetype:.md        added:0          removed:2
+   filetype:.lst       added:16         removed:0
+   filetype:.txt       added:0          removed:0
+   filetype:.properties added:5          removed:0
+   filetype:.xml       added:167        removed:50
+   filetype:.java      added:2269       removed:2037
+   binfile:.class      number:33
+   binfile:.png        number:1
+   binfile:.jar        number:17
+------
+User: rivota2010       commits:17       pullrequests:1        othermerges:1       
+   filetype:.xml       added:40         removed:3
+   filetype:.md        added:2          removed:0
+   filetype:.java      added:287        removed:9
+   filetype:.txt       added:0          removed:0
+   binfile:.class      number:40
+------
+User: rivota           commits:2        pullrequests:0        othermerges:0       
+   filetype:.txt       added:8          removed:0
+   filetype:.css       added:458        removed:0
+   filetype:.lst       added:16         removed:0
+   filetype:.properties added:5          removed:0
+   filetype:.xml       added:224        removed:0
+   filetype:.java      added:1055       removed:132
+   binfile:.class      number:14
+   binfile:.jar        number:1
+------
+User: Jaedyn Whitfield commits:4        pullrequests:1        othermerges:0       
+   filetype:.java      added:235        removed:2
+------
+========== WIKI USER STATS =========
+User statistics, generated on 2024-11-18 09:49:16.710240
+------
+User: josea833         commits:19       pullrequests:0        othermerges:0       
+   filetype:.md        added:188        removed:49
+------
+User: JayRaeBeaR       commits:13       pullrequests:0        othermerges:0       
+   filetype:.md        added:53         removed:30
+------
+User: rivota2010       commits:13       pullrequests:0        othermerges:0       
+   filetype:.md        added:137        removed:101
+   filetype:.md"       added:34         removed:2
+------
+User: Jaedyn Whitfield commits:17       pullrequests:0        othermerges:0       
+   filetype:.md        added:112        removed:43
+------

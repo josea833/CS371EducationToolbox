@@ -1,0 +1,15 @@
+com\example\taskmanager\Main.class
+com\example\taskmanager\Constants.class
+com\example\taskmanager\model\Course.class
+com\example\taskmanager\view\GradeBookPane.class
+com\example\taskmanager\model\Task.class
+com\example\taskmanager\view\StatisticsWindow.class
+com\example\taskmanager\Gradebook.class
+com\example\taskmanager\view\TaskPane.class
+com\example\taskmanager\model\GradeBookBase.class
+com\example\taskmanager\view\CalendarWidget.class
+com\example\taskmanager\controller\GradeBookController.class
+com\example\taskmanager\model\Assignment.class
+com\example\taskmanager\controller\TaskManagerController.class
+com\example\taskmanager\SuperMain.class
+com\example\taskmanager\StudentTasker.class
